@@ -15,20 +15,6 @@
 <p>Open this link on a phone with the GrayMesh app to add it there.</p>
 <p class="small">Everything after the # in this link stays on your device. This site never receives it.</p>
 </main>
-<script>
-// Read only the fragment, in the browser: it is never sent to the server.
-const f = new URLSearchParams(location.hash.slice(1));
-const name = (f.get('n') || '').slice(0, 64);
-const kind = f.has('k') ? 'contact' : f.has('c') ? 'private channel' : f.has('o') ? 'channel' : '';
-if (kind) {
-  document.getElementById('what').textContent = 'A GrayMesh ' + kind;
-  const label = kind === 'channel' ? '#' + (f.get('o') || '') : name;
-  if (label) {
-    document.getElementById('name').textContent = label;
-    document.getElementById('kind').textContent = kind;
-    document.getElementById('who').hidden = false;
-  }
-}
-</script>
+<script src="/code.js"></script>
 </body>
 </html>
