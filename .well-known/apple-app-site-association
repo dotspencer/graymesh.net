@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["BVXWVLHLQJ.net.graymesh.app"],
+        "components": [
+          { "/": "/code", "comment": "Contact and channel codes" },
+          { "/": "/code/*" }
+        ]
+      }
+    ]
+  }
+}
