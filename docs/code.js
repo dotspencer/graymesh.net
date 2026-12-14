@@ -1,15 +1,21 @@
 // Show what a share link holds. Reads only the fragment, in the browser:
-// it is never sent to the server.
-const raw = decodeURIComponent(location.hash.slice(1));
-const channel = location.pathname.startsWith('/code/channel');
-const key = /^[0-9a-fA-F]{64}/.test(raw) ? raw.slice(0, 64) : '';
-let name = key ? raw.slice(65) : raw;
+// it is never sent to the server. Format: #<kind>.<rest> (see graymesh docs/links.md).
+const hash = location.hash.slice(1);
+const dot = hash.indexOf('.');
+const kind = dot < 0 ? hash : hash.slice(0, dot);
+const rest = dot < 0 ? '' : hash.slice(dot + 1);
+const keyed = /^[0-9a-fA-F]{64}(\.|$)/.test(rest);
+let name = keyed ? rest.slice(65) : rest;
+try { name = decodeURIComponent(name); } catch (e) {}
 name = name.slice(0, 64);
-const kind = channel ? (key ? 'private channel' : 'channel') : 'contact';
-document.getElementById('what').textContent = 'A GrayMesh ' + kind;
-const label = channel && !key ? '#' + name : name;
+let what = 'code';
+if (kind === 'contact' && keyed) what = 'contact';
+else if (kind === 'channel' && keyed && name) what = 'private channel';
+else if (kind === 'channel' && !keyed && name) { what = 'channel'; name = '#' + name; }
+else name = '';
+document.getElementById('what').textContent = 'A GrayMesh ' + what;
 if (name) {
-  document.getElementById('name').textContent = label;
-  document.getElementById('kind').textContent = kind;
+  document.getElementById('name').textContent = name;
+  document.getElementById('kind').textContent = what;
   document.getElementById('who').hidden = false;
 }
