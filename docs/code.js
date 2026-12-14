@@ -6,6 +6,8 @@ const kind = dot < 0 ? hash : hash.slice(0, dot);
 const rest = dot < 0 ? '' : hash.slice(dot + 1);
 const keyed = /^[0-9a-fA-F]{64}(\.|$)/.test(rest);
 let name = keyed ? rest.slice(65) : rest;
+// A contact's verify token (16 hex) comes before the name.
+if (kind === 'contact' && keyed) name = name.replace(/^[0-9a-fA-F]{16}(\.|$)/, '');
 try { name = decodeURIComponent(name); } catch (e) {}
 name = name.slice(0, 64);
 let what = 'code';
