@@ -1,0 +1,14 @@
+{
+  "version": "2f446272",
+  "size": 317956,
+  "crc32": "805e7774",
+  "sha256": "e73afbe62f8e1ea002164c11f9d765ef73b09c4cc5a6a0af4aec420cb3ac421f",
+  "url": "https://graymesh.net/firmware/graymesh-2f446272.bin",
+  "notes": [
+    "Unified power-cut-safe flash writes",
+    "Battery-safe BLE firmware updates",
+    "Symmetric contact verification and cleaner routing"
+  ],
+  "min_app": "0.1",
+  "signature": ""
+}
