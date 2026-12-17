@@ -5,9 +5,31 @@
   "sha256": "e73afbe62f8e1ea002164c11f9d765ef73b09c4cc5a6a0af4aec420cb3ac421f",
   "url": "https://graymesh.net/firmware/graymesh-2f446272.bin",
   "notes": [
-    "Unified power-cut-safe flash writes",
-    "Battery-safe BLE firmware updates",
-    "Symmetric contact verification and cleaner routing"
+    "Unified power-cut-safe flash writes with test commands in every build",
+    "Battery-safe BLE firmware updates (HFXO guard during MPSL flash erases)",
+    "Symmetric contact verification tokens and cleaner routing (removed dead-weight routing rules)",
+    "Conversation tombstones on contact removal and channel leave"
+  ],
+  "releases": [
+    {
+      "version": "2f446272",
+      "date": "2026-12-17",
+      "notes": [
+        "Unified power-cut-safe flash writes with test commands in every build",
+        "Battery-safe BLE firmware updates (HFXO guard during MPSL flash erases)",
+        "Symmetric contact verification tokens and cleaner routing (removed dead-weight routing rules)",
+        "Conversation tombstones on contact removal and channel leave"
+      ]
+    },
+    {
+      "version": "51228564",
+      "date": "2026-12-17",
+      "notes": [
+        "Messages (received and sent) stored on the node with timestamps and per-chat read state",
+        "Contact `waiting` gate on DMs and automatic `notcontact` recovery",
+        "Saved 128-entry heard list with signed `whois` / `I-am` names and node types"
+      ]
+    }
   ],
   "min_app": "0.1",
   "signature": ""
