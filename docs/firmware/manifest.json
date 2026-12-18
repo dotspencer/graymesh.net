@@ -1,13 +1,20 @@
 {
-  "version": "5d630dee",
-  "size": 318948,
-  "crc32": "2dda34e5",
-  "sha256": "f3cc89e6263d5d36e11a93b97fa1e179b03cb4ef3d302ef909ca80fea5270667",
-  "url": "https://graymesh.net/firmware/graymesh-5d630dee.bin",
+  "version": "16846af7",
+  "size": 318820,
+  "crc32": "649a83f2",
+  "sha256": "4d45a4b8e7fec7bdd2ebd37a51b251706fb359b8cf9490d5c55048598a9935c6",
+  "url": "https://graymesh.net/firmware/graymesh-16846af7.bin",
   "notes": [
-    "Track 24 hours of hourly battery voltage readings (`bat24`) in health replies for local and remote solar monitoring"
+    "Switch straight to flooding on the second DM try after a missed 4 s neighbor attempt so portable nodes recover faster after moving away"
   ],
   "releases": [
+    {
+      "version": "16846af7",
+      "date": "2026-12-18",
+      "notes": [
+        "Switch straight to flooding on the second DM try after a missed 4 s neighbor attempt so portable nodes recover faster after moving away"
+      ]
+    },
     {
       "version": "5d630dee",
       "date": "2026-12-18",
@@ -65,5 +72,5 @@
     }
   ],
   "min_app": "0.1",
-  "signature": "4c4a7169b51755ebf19ae08fe06c6de90e60fb1e77bbb912738a2f2ca0a23df60cad4394b0710cc0cd12c49470d27960c254031bc99c326198d42eafdb5b740d"
+  "signature": "e38e1f2fc84d9b857f3c84e353f613eb7ab08b94128d19a6a9449dc5982f0051b94b62f74f61890bda6d523234683d6fc5942795bc5503bdb111548fb2d6b302"
 }
