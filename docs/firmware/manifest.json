@@ -1,13 +1,20 @@
 {
-  "version": "16846af7",
+  "version": "9541b5c5",
   "size": 318820,
-  "crc32": "649a83f2",
-  "sha256": "4d45a4b8e7fec7bdd2ebd37a51b251706fb359b8cf9490d5c55048598a9935c6",
-  "url": "https://graymesh.net/firmware/graymesh-16846af7.bin",
+  "crc32": "8bfeed33",
+  "sha256": "b128d75a77f95dbfb5081254c2230e12ed42e4ca63a15340e8bbe2778db7c4e8",
+  "url": "https://graymesh.net/firmware/graymesh-9541b5c5.bin",
   "notes": [
-    "Switch straight to flooding on the second DM try after a missed 4 s neighbor attempt so portable nodes recover faster after moving away"
+    "Update heard reach when a newer packet arrives only through a relay instead of sticking on stale direct signal"
   ],
   "releases": [
+    {
+      "version": "9541b5c5",
+      "date": "2026-12-18",
+      "notes": [
+        "Update heard reach when a newer packet arrives only through a relay instead of sticking on stale direct signal"
+      ]
+    },
     {
       "version": "16846af7",
       "date": "2026-12-18",
@@ -72,5 +79,5 @@
     }
   ],
   "min_app": "0.1",
-  "signature": "e38e1f2fc84d9b857f3c84e353f613eb7ab08b94128d19a6a9449dc5982f0051b94b62f74f61890bda6d523234683d6fc5942795bc5503bdb111548fb2d6b302"
+  "signature": "f207d8678361f52a2ffa525e0dcf7e97f95ce0afdb66ab5ddf0ec882232d4441ecf433af4f2f98af049a794e49a542a69ce99e91cc7da50fb0336d6573a78e0a"
 }
