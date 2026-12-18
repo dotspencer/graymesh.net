@@ -1,13 +1,20 @@
 {
-  "version": "0d603b59",
-  "size": 318564,
-  "crc32": "87766fba",
-  "sha256": "9420d61d5233bd5c2a4fbe236b5cf7d3737405634a88c55516978c115832ce95",
-  "url": "https://graymesh.net/firmware/graymesh-0d603b59.bin",
+  "version": "5d630dee",
+  "size": 318948,
+  "crc32": "2dda34e5",
+  "sha256": "f3cc89e6263d5d36e11a93b97fa1e179b03cb4ef3d302ef909ca80fea5270667",
+  "url": "https://graymesh.net/firmware/graymesh-5d630dee.bin",
   "notes": [
-    "Freshly flashed or wiped nodes now default to Portable until configured as Fixed"
+    "Track 24 hours of hourly battery voltage readings (`bat24`) in health replies for local and remote solar monitoring"
   ],
   "releases": [
+    {
+      "version": "5d630dee",
+      "date": "2026-12-18",
+      "notes": [
+        "Track 24 hours of hourly battery voltage readings (`bat24`) in health replies for local and remote solar monitoring"
+      ]
+    },
     {
       "version": "0d603b59",
       "date": "2026-12-18",
@@ -58,5 +65,5 @@
     }
   ],
   "min_app": "0.1",
-  "signature": "7577fb4113d4aeadf845098d0ccb77824c1499d7e03b6b7f1352f1631230c22deea7ddd9d4592118cb5722dd5f8b3f4dffb26170f8b5506c15ca8c993524c202"
+  "signature": "4c4a7169b51755ebf19ae08fe06c6de90e60fb1e77bbb912738a2f2ca0a23df60cad4394b0710cc0cd12c49470d27960c254031bc99c326198d42eafdb5b740d"
 }
