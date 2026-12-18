@@ -1,13 +1,20 @@
 {
-  "version": "c715f801",
+  "version": "0d603b59",
   "size": 318564,
-  "crc32": "7bd8494e",
-  "sha256": "6090b93a53fea86f885ab9dd66458da7549bd46ffe79f63ed67132c6a85a1664",
-  "url": "https://graymesh.net/firmware/graymesh-c715f801.bin",
+  "crc32": "87766fba",
+  "sha256": "9420d61d5233bd5c2a4fbe236b5cf7d3737405634a88c55516978c115832ce95",
+  "url": "https://graymesh.net/firmware/graymesh-0d603b59.bin",
   "notes": [
-    "Public `#` channel names are now normalized to lowercase (`a-z`, `0-9`, `-`, `_`) so mixed casing always joins the same channel"
+    "Freshly flashed or wiped nodes now default to Portable until configured as Fixed"
   ],
   "releases": [
+    {
+      "version": "0d603b59",
+      "date": "2026-12-18",
+      "notes": [
+        "Freshly flashed or wiped nodes now default to Portable until configured as Fixed"
+      ]
+    },
     {
       "version": "c715f801",
       "date": "2026-12-17",
@@ -51,5 +58,5 @@
     }
   ],
   "min_app": "0.1",
-  "signature": "795ceb150d69f73b2d1e7d580d58b6752f23e803e150fbbca3f3d19b6cca4e0c66f558e5d29205954a0e29b3a72f2688c4cba172b8357d432d36905035732509"
+  "signature": "7577fb4113d4aeadf845098d0ccb77824c1499d7e03b6b7f1352f1631230c22deea7ddd9d4592118cb5722dd5f8b3f4dffb26170f8b5506c15ca8c993524c202"
 }
