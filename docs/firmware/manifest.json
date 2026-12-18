@@ -1,14 +1,20 @@
 {
-  "version": "fafc70f1",
-  "size": 317988,
-  "crc32": "1e74f297",
-  "sha256": "9711560b16eeb10a335d9bc26e88310f5737749ad6836e6215ef2405a111fd66",
-  "url": "https://graymesh.net/firmware/graymesh-fafc70f1.bin",
+  "version": "6b746bff",
+  "size": 318276,
+  "crc32": "2392fa10",
+  "sha256": "c1b4ec89f3d46f5763259c9937c35a67e6584a8174e1c090345fa97447169516",
+  "url": "https://graymesh.net/firmware/graymesh-6b746bff.bin",
   "notes": [
-    "Dedicated GrayMesh LoRa sync word (0x47) to ignore default 0x12 traffic (requires updating all nodes in your mesh)",
-    "Reject \"-\" and blank node names"
+    "Clear saved messages for any channel (or DM) without leaving it (`clear` command + Channel Info)"
   ],
   "releases": [
+    {
+      "version": "6b746bff",
+      "date": "2026-12-17",
+      "notes": [
+        "Clear saved messages for any channel (or DM) without leaving it (`clear` command + Channel Info)"
+      ]
+    },
     {
       "version": "fafc70f1",
       "date": "2026-12-17",
@@ -38,5 +44,5 @@
     }
   ],
   "min_app": "0.1",
-  "signature": "15304d8c519406f27a492c98b71a7215384de19d9cfb1541b343dec1e75e1ac46f8ed7f9b734bcb8a726d691fe7c150589b484c665d47a1ef06889bd678fe40c"
+  "signature": "5739d6b47bfbcd222e86671c8dd22715801daf5f2ec7d296f2c6096d5634507b49c6fe992eb5b80c25901450db73e98b3eefa23a057f80c625b345d472154d08"
 }
