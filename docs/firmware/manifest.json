@@ -1,16 +1,22 @@
 {
-  "version": "2f446272",
-  "size": 317956,
-  "crc32": "805e7774",
-  "sha256": "e73afbe62f8e1ea002164c11f9d765ef73b09c4cc5a6a0af4aec420cb3ac421f",
-  "url": "https://graymesh.net/firmware/graymesh-2f446272.bin",
+  "version": "fafc70f1",
+  "size": 317988,
+  "crc32": "1e74f297",
+  "sha256": "9711560b16eeb10a335d9bc26e88310f5737749ad6836e6215ef2405a111fd66",
+  "url": "https://graymesh.net/firmware/graymesh-fafc70f1.bin",
   "notes": [
-    "Unified power-cut-safe flash writes with test commands in every build",
-    "Battery-safe BLE firmware updates (HFXO guard during MPSL flash erases)",
-    "Symmetric contact verification tokens and cleaner routing (removed dead-weight routing rules)",
-    "Conversation tombstones on contact removal and channel leave"
+    "Dedicated GrayMesh LoRa sync word (0x47) to ignore default 0x12 traffic (requires updating all nodes in your mesh)",
+    "Reject \"-\" and blank node names"
   ],
   "releases": [
+    {
+      "version": "fafc70f1",
+      "date": "2026-12-17",
+      "notes": [
+        "Dedicated GrayMesh LoRa sync word (0x47) to ignore default 0x12 traffic (requires updating all nodes in your mesh)",
+        "Reject \"-\" and blank node names"
+      ]
+    },
     {
       "version": "2f446272",
       "date": "2026-12-17",
@@ -32,5 +38,5 @@
     }
   ],
   "min_app": "0.1",
-  "signature": "56dc15776ed2a9a4f4b25faf7951fc62ed02d953de9be4b08e93af550b9712e4fbd28c47163178004c88aeadaec16169f7e91b7c751bbe6bdbe0ff79208b3e02"
+  "signature": "15304d8c519406f27a492c98b71a7215384de19d9cfb1541b343dec1e75e1ac46f8ed7f9b734bcb8a726d691fe7c150589b484c665d47a1ef06889bd678fe40c"
 }
