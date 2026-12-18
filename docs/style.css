@@ -14,4 +14,9 @@ p{margin:0 0 14px;color:#C9CBCF}
 .card{background:#1C1D1F;border:1px solid #2C2E31;border-radius:4px;padding:16px 18px;margin:18px 0}
 .card b{display:block;font-size:19px;color:#F1F1EF}
 .small{font-size:14px;color:#8A8D93}
+h2{font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:#8A8D93;margin:26px 0 10px}
+ol,ul{margin:0 0 14px;padding-left:20px;color:#C9CBCF}
+li{margin:0 0 8px}
+li b{color:#F1F1EF}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:14px;background:#222326;border:1px solid #2C2E31;border-radius:2px;padding:1px 5px;color:#F1F1EF}
 a{color:#FF8A3D}
