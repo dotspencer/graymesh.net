@@ -1,15 +1,20 @@
 {
-  "version": "27f8986f",
-  "size": 320740,
-  "crc32": "fcf9af35",
-  "sha256": "399cd7381bf12771fd41aeffc1568ec42819a015f533fc8b0cb4160606c3bb86",
-  "url": "https://graymesh.net/firmware/graymesh-27f8986f.bin",
+  "version": "f229e5e8",
+  "size": 321604,
+  "crc32": "bcc278d1",
+  "sha256": "ec5c55fdcb80789758c5edbdb38336751bceee44141980de794c543692a755b2",
+  "url": "https://graymesh.net/firmware/graymesh-f229e5e8.bin",
   "notes": [
-    "Node names now use letters, numbers, spaces and - _ . ' ( ) [ ] & ! ? +, up to 16 characters. Names other nodes already use still show as they are",
-    "After a rename, your iPhone's Bluetooth settings show the new name on its own, without restarting the node",
-    "Fixed: a node named 14 characters or longer lost Bluetooth after restarting, so the app couldn't connect and updates couldn't install"
+    "Fixed: a rare crash while saving to flash, most likely during a firmware update, which stopped the update partway. The node kept its old firmware and kept running"
   ],
   "releases": [
+    {
+      "version": "f229e5e8",
+      "date": "2026-12-21",
+      "notes": [
+        "Fixed: a rare crash while saving to flash, most likely during a firmware update, which stopped the update partway. The node kept its old firmware and kept running"
+      ]
+    },
     {
       "version": "27f8986f",
       "date": "2026-12-21",
@@ -105,5 +110,5 @@
     }
   ],
   "min_app": "0.1",
-  "signature": "62476d2d1e843f9e44094c0304c84c5a6a8225c3d7c1907cfa777f9df01beb3d91ab55502a31438cc4dc8e9b573451385e6df506102b2c4b58e5e8046ad5e106"
+  "signature": "d3e2692b30fdc446c6a2fbd7e2f2083b69545cf5f80e8dbdf9e57d1eb1291ba0a69846d14c37adee6b85c68afed269ac840aa2d93675eb2782dd6270e365f002"
 }
