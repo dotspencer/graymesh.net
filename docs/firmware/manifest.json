@@ -5,14 +5,14 @@
   "sha256": "a7f54bd63a73697266b4d619322ae857816533a08635d4cf9b1b4e7426e96587",
   "url": "https://graymesh.net/firmware/graymesh-5fe2ee6a.bin",
   "notes": [
-    "After you rename your node, it refreshes its Bluetooth name the next time it advertises. If your phone is connected, the change takes effect when it disconnects"
+    "Removed a redundant Bluetooth name update that ran while your phone was connected. Renaming works as before, with no visible change expected on iPhone."
   ],
   "releases": [
     {
       "version": "5fe2ee6a",
       "date": "2026-12-21",
       "notes": [
-        "After you rename your node, it refreshes its Bluetooth name the next time it advertises. If your phone is connected, the change takes effect when it disconnects"
+        "Removed a redundant Bluetooth name update that ran while your phone was connected. Renaming works as before, with no visible change expected on iPhone."
       ]
     },
     {
