@@ -1,14 +1,24 @@
 {
-  "version": "afcb108b",
-  "size": 320612,
-  "crc32": "5a6ae2fd",
-  "sha256": "44f0a0007482ca84beaff2fd69ef782378c6233f056e36a2ecda3c6669c2d666",
-  "url": "https://graymesh.net/firmware/graymesh-afcb108b.bin",
+  "version": "27f8986f",
+  "size": 320740,
+  "crc32": "fcf9af35",
+  "sha256": "399cd7381bf12771fd41aeffc1568ec42819a015f533fc8b0cb4160606c3bb86",
+  "url": "https://graymesh.net/firmware/graymesh-27f8986f.bin",
   "notes": [
-    "If a name, type or channel change can't be saved, your node now says so and keeps everything as it was, messages included",
-    "After an unexpected restart, the node's health shows where it happened, to help find and fix the cause"
+    "Node names now use letters, numbers, spaces and - _ . ' ( ) [ ] & ! ? +, up to 16 characters. Names other nodes already use still show as they are",
+    "After a rename, your iPhone's Bluetooth settings show the new name on its own, without restarting the node",
+    "Fixed: a node named 14 characters or longer lost Bluetooth after restarting, so the app couldn't connect and updates couldn't install"
   ],
   "releases": [
+    {
+      "version": "27f8986f",
+      "date": "2026-12-21",
+      "notes": [
+        "Node names now use letters, numbers, spaces and - _ . ' ( ) [ ] & ! ? +, up to 16 characters. Names other nodes already use still show as they are",
+        "After a rename, your iPhone's Bluetooth settings show the new name on its own, without restarting the node",
+        "Fixed: a node named 14 characters or longer lost Bluetooth after restarting, so the app couldn't connect and updates couldn't install"
+      ]
+    },
     {
       "version": "afcb108b",
       "date": "2026-12-20",
@@ -95,5 +105,5 @@
     }
   ],
   "min_app": "0.1",
-  "signature": "0a63e48c2ea15add30c56b3cf3058142672d8af912f0a23cad9f1d013466508456ef3353607e53f0e3d9f12f916c3a411ff6584d3beff47c8cf8128a3fbdd10c"
+  "signature": "62476d2d1e843f9e44094c0304c84c5a6a8225c3d7c1907cfa777f9df01beb3d91ab55502a31438cc4dc8e9b573451385e6df506102b2c4b58e5e8046ad5e106"
 }
