@@ -1,13 +1,20 @@
 {
-  "version": "9541b5c5",
-  "size": 318820,
-  "crc32": "8bfeed33",
-  "sha256": "b128d75a77f95dbfb5081254c2230e12ed42e4ca63a15340e8bbe2778db7c4e8",
-  "url": "https://graymesh.net/firmware/graymesh-9541b5c5.bin",
+  "version": "cd0bed4c",
+  "size": 319012,
+  "crc32": "2deb1d69",
+  "sha256": "bd3942b2f12a5278526c450173d299c7971256f51014c19752e85b76466fed5e",
+  "url": "https://graymesh.net/firmware/graymesh-cd0bed4c.bin",
   "notes": [
-    "Update heard reach when a newer packet arrives only through a relay instead of sticking on stale direct signal"
+    "Refresh a saved contact\u2019s name from node details without sending a DM. Your node checks the signed reply against the full saved key and leaves verification and pending requests unchanged."
   ],
   "releases": [
+    {
+      "version": "cd0bed4c",
+      "date": "2026-12-20",
+      "notes": [
+        "Refresh a saved contact\u2019s name from node details without sending a DM. Your node checks the signed reply against the full saved key and leaves verification and pending requests unchanged."
+      ]
+    },
     {
       "version": "9541b5c5",
       "date": "2026-12-18",
@@ -79,5 +86,5 @@
     }
   ],
   "min_app": "0.1",
-  "signature": "f207d8678361f52a2ffa525e0dcf7e97f95ce0afdb66ab5ddf0ec882232d4441ecf433af4f2f98af049a794e49a542a69ce99e91cc7da50fb0336d6573a78e0a"
+  "signature": "0a86b1fcaf0efc89e436340d5d16e6b795fa8638946eec596cd314ad4fae896eb4a659d3a9466710f046b3b3a3da03689c05edd342c11e61773e585af5662a01"
 }
