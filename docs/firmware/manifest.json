@@ -1,13 +1,20 @@
 {
-  "version": "f229e5e8",
-  "size": 321604,
-  "crc32": "bcc278d1",
-  "sha256": "ec5c55fdcb80789758c5edbdb38336751bceee44141980de794c543692a755b2",
-  "url": "https://graymesh.net/firmware/graymesh-f229e5e8.bin",
+  "version": "5fe2ee6a",
+  "size": 321284,
+  "crc32": "cdb576b1",
+  "sha256": "a7f54bd63a73697266b4d619322ae857816533a08635d4cf9b1b4e7426e96587",
+  "url": "https://graymesh.net/firmware/graymesh-5fe2ee6a.bin",
   "notes": [
-    "Fixed: a rare crash while saving to flash, most likely during a firmware update, which stopped the update partway. The node kept its old firmware and kept running"
+    "After you rename your node, it refreshes its Bluetooth name the next time it advertises. If your phone is connected, the change takes effect when it disconnects"
   ],
   "releases": [
+    {
+      "version": "5fe2ee6a",
+      "date": "2026-12-21",
+      "notes": [
+        "After you rename your node, it refreshes its Bluetooth name the next time it advertises. If your phone is connected, the change takes effect when it disconnects"
+      ]
+    },
     {
       "version": "f229e5e8",
       "date": "2026-12-21",
@@ -110,5 +117,5 @@
     }
   ],
   "min_app": "0.1",
-  "signature": "d3e2692b30fdc446c6a2fbd7e2f2083b69545cf5f80e8dbdf9e57d1eb1291ba0a69846d14c37adee6b85c68afed269ac840aa2d93675eb2782dd6270e365f002"
+  "signature": "67e3544af41226c342f0b3b459756281eeb71784e19ff9e3e50960bf0ee69aeff51d9f64cd4d09a3aa3e62866dc43c2f9778a1a8ee7582a48efe88a599dbdb0c"
 }
