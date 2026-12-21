@@ -1,13 +1,22 @@
 {
-  "version": "cd0bed4c",
-  "size": 319012,
-  "crc32": "2deb1d69",
-  "sha256": "bd3942b2f12a5278526c450173d299c7971256f51014c19752e85b76466fed5e",
-  "url": "https://graymesh.net/firmware/graymesh-cd0bed4c.bin",
+  "version": "afcb108b",
+  "size": 320612,
+  "crc32": "5a6ae2fd",
+  "sha256": "44f0a0007482ca84beaff2fd69ef782378c6233f056e36a2ecda3c6669c2d666",
+  "url": "https://graymesh.net/firmware/graymesh-afcb108b.bin",
   "notes": [
-    "Refresh a saved contact\u2019s name from node details without sending a DM. Your node checks the signed reply against the full saved key and leaves verification and pending requests unchanged."
+    "If a name, type or channel change can't be saved, your node now says so and keeps everything as it was, messages included",
+    "After an unexpected restart, the node's health shows where it happened, to help find and fix the cause"
   ],
   "releases": [
+    {
+      "version": "afcb108b",
+      "date": "2026-12-20",
+      "notes": [
+        "If a name, type or channel change can't be saved, your node now says so and keeps everything as it was, messages included",
+        "After an unexpected restart, the node's health shows where it happened, to help find and fix the cause"
+      ]
+    },
     {
       "version": "cd0bed4c",
       "date": "2026-12-20",
@@ -86,5 +95,5 @@
     }
   ],
   "min_app": "0.1",
-  "signature": "0a86b1fcaf0efc89e436340d5d16e6b795fa8638946eec596cd314ad4fae896eb4a659d3a9466710f046b3b3a3da03689c05edd342c11e61773e585af5662a01"
+  "signature": "0a63e48c2ea15add30c56b3cf3058142672d8af912f0a23cad9f1d013466508456ef3353607e53f0e3d9f12f916c3a411ff6584d3beff47c8cf8128a3fbdd10c"
 }
