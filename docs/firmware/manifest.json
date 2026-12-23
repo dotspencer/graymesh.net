@@ -1,16 +1,20 @@
 {
-  "version": "87022d9f",
-  "size": 323332,
-  "crc32": "b7a47528",
-  "sha256": "5b9a27754ad841853d66a4408d036a5b91fb2f3bf6063ec9a2dd991cc91cacfb",
-  "url": "https://graymesh.net/firmware/graymesh-87022d9f.bin",
+  "version": "2b6a1186",
+  "size": 323364,
+  "crc32": "feae9bf3",
+  "sha256": "8d70c25403b7888b51db3ee6755d576b09498c1891fa6212964d376282a50464",
+  "url": "https://graymesh.net/firmware/graymesh-2b6a1186.bin",
   "notes": [
-    "Contacts are simpler: there's one kind of contact and one kind of request. Someone asks to connect, and you accept or ignore",
-    "Update the GrayMesh app first: an older app shows no contacts once your node has this version. Your contacts and messages are kept",
-    "QR codes and links are shorter. Make a new one to share: codes from an older app no longer work properly",
-    "A node pretending to be one of your contacts with a different key is refused"
+    "Fixed: with several portable nodes close together, a rooftop node could stay quiet because it heard them repeat a message first, and the message went no further. Rooftop nodes now pass it on anyway"
   ],
   "releases": [
+    {
+      "version": "2b6a1186",
+      "date": "2026-12-23",
+      "notes": [
+        "Fixed: with several portable nodes close together, a rooftop node could stay quiet because it heard them repeat a message first, and the message went no further. Rooftop nodes now pass it on anyway"
+      ]
+    },
     {
       "version": "87022d9f",
       "date": "2026-12-23",
@@ -159,5 +163,5 @@
     }
   ],
   "min_app": "0.1",
-  "signature": "1da558fefedcc21d95faf5c5a124b4bc0d4d7c1d8b4ced278011da923bd3d04c27039f02ec7d5afac49ef7944a9cab5bdc9eec98429af622feaaa1318fd8fe0e"
+  "signature": "df76be2124e97ff29a417d6a5e577fb360cca9731c8bbc1bfcce88396c553e81a890c833f2b9863c9d3056f0dec2c0e8fbdd14b8d2f58641f57a21afb03eb905"
 }
