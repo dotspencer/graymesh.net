@@ -1,13 +1,28 @@
 {
-  "version": "5fe2ee6a",
-  "size": 321284,
-  "crc32": "cdb576b1",
-  "sha256": "a7f54bd63a73697266b4d619322ae857816533a08635d4cf9b1b4e7426e96587",
-  "url": "https://graymesh.net/firmware/graymesh-5fe2ee6a.bin",
+  "version": "e59527ec",
+  "size": 321796,
+  "crc32": "53fa821f",
+  "sha256": "a82f8b1f59065a1bcdbe78092810fde131838d0e021dc10e38447293e5f001f9",
+  "url": "https://graymesh.net/firmware/graymesh-e59527ec.bin",
   "notes": [
-    "Removed a redundant Bluetooth name update that ran while your phone was connected. Renaming works as before, with no visible change expected on iPhone."
+    "Your node hears weak signals slightly better, using a little more power while listening",
+    "Fixed: a node whose radio kept failing to check for a clear channel could stop sending. It now resets the radio, and warns when the channel has been busy for a minute",
+    "Fixed: losing power while old messages were being cleared could leave damaged space that confused message saving. Your node now spots it and cleans it up",
+    "Loading long lists over a slow Bluetooth connection can no longer hold a node up long enough to restart it",
+    "After a crash, a node's health shows where it happened over the mesh too, not only when connected"
   ],
   "releases": [
+    {
+      "version": "e59527ec",
+      "date": "2026-12-22",
+      "notes": [
+        "Your node hears weak signals slightly better, using a little more power while listening",
+        "Fixed: a node whose radio kept failing to check for a clear channel could stop sending. It now resets the radio, and warns when the channel has been busy for a minute",
+        "Fixed: losing power while old messages were being cleared could leave damaged space that confused message saving. Your node now spots it and cleans it up",
+        "Loading long lists over a slow Bluetooth connection can no longer hold a node up long enough to restart it",
+        "After a crash, a node's health shows where it happened over the mesh too, not only when connected"
+      ]
+    },
     {
       "version": "5fe2ee6a",
       "date": "2026-12-21",
@@ -117,5 +132,5 @@
     }
   ],
   "min_app": "0.1",
-  "signature": "67e3544af41226c342f0b3b459756281eeb71784e19ff9e3e50960bf0ee69aeff51d9f64cd4d09a3aa3e62866dc43c2f9778a1a8ee7582a48efe88a599dbdb0c"
+  "signature": "1b3d274a2dfc078a7352ce0e10ce23d8599337d5ca8a80d3f11f35bea033dc381865ac85683f715c5bd41af104d3ebbb333c2c5446f55df337fd650d924a9705"
 }
