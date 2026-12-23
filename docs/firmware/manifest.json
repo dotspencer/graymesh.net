@@ -1,16 +1,22 @@
 {
-  "version": "ea08fb55",
-  "size": 324388,
-  "crc32": "cb792340",
-  "sha256": "46310160fbf9b6e1a8f6eed35414d25c7d39e815a4812e2954c3b8697d70578d",
-  "url": "https://graymesh.net/firmware/graymesh-ea08fb55.bin",
+  "version": "41ed5cf3",
+  "size": 325156,
+  "crc32": "bc761e8f",
+  "sha256": "920cba212765578d025749778a1b5c4bc4bb5574f695b2bce94ff9a2d8eaf23e",
+  "url": "https://graymesh.net/firmware/graymesh-41ed5cf3.bin",
   "notes": [
-    "Fixed: if a node's radio reset itself, say in a brief power dip, the node could stop hearing anything until it was restarted. It now notices within seconds and sets the radio up again",
-    "Fixed: a very strong signal nearby could leave the radio hard of hearing",
-    "Fixed: a channel message that first arrived damaged could be lost, even when a good copy followed",
-    "Fixed: losing power at just the wrong moment could make a node reuse old message numbers"
+    "More direct messages show as delivered: when a node confirms a message and hears no other node pass the confirmation on, it sends it once more",
+    "A node's health shows its busiest channel load since it started, and how often it repeated a confirmation"
   ],
   "releases": [
+    {
+      "version": "41ed5cf3",
+      "date": "2026-12-23",
+      "notes": [
+        "More direct messages show as delivered: when a node confirms a message and hears no other node pass the confirmation on, it sends it once more",
+        "A node's health shows its busiest channel load since it started, and how often it repeated a confirmation"
+      ]
+    },
     {
       "version": "ea08fb55",
       "date": "2026-12-22",
@@ -141,5 +147,5 @@
     }
   ],
   "min_app": "0.1",
-  "signature": "67300c9ed26222cd63551144d3e42369b4398f2ee9ac667ef347ff55988bf880a7204efef005d2eb3930479f710bd025c5c84fde8fd1cdc63f02b4ffd00d1701"
+  "signature": "8cd057ed39c281f64303957e707254464abf33c4d7dae0b6ed9118f359b6bf6294b871dea573a9e7dcb08b580a12900b3533e8e8f409e058193b3b1e8df97109"
 }
