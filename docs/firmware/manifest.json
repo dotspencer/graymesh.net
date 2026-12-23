@@ -1,14 +1,26 @@
 {
-  "version": "41ed5cf3",
-  "size": 325156,
-  "crc32": "bc761e8f",
-  "sha256": "920cba212765578d025749778a1b5c4bc4bb5574f695b2bce94ff9a2d8eaf23e",
-  "url": "https://graymesh.net/firmware/graymesh-41ed5cf3.bin",
+  "version": "87022d9f",
+  "size": 323332,
+  "crc32": "b7a47528",
+  "sha256": "5b9a27754ad841853d66a4408d036a5b91fb2f3bf6063ec9a2dd991cc91cacfb",
+  "url": "https://graymesh.net/firmware/graymesh-87022d9f.bin",
   "notes": [
-    "More direct messages show as delivered: when a node confirms a message and hears no other node pass the confirmation on, it sends it once more",
-    "A node's health shows its busiest channel load since it started, and how often it repeated a confirmation"
+    "Contacts are simpler: there's one kind of contact and one kind of request. Someone asks to connect, and you accept or ignore",
+    "Update the GrayMesh app first: an older app shows no contacts once your node has this version. Your contacts and messages are kept",
+    "QR codes and links are shorter. Make a new one to share: codes from an older app no longer work properly",
+    "A node pretending to be one of your contacts with a different key is refused"
   ],
   "releases": [
+    {
+      "version": "87022d9f",
+      "date": "2026-12-23",
+      "notes": [
+        "Contacts are simpler: there's one kind of contact and one kind of request. Someone asks to connect, and you accept or ignore",
+        "Update the GrayMesh app first: an older app shows no contacts once your node has this version. Your contacts and messages are kept",
+        "QR codes and links are shorter. Make a new one to share: codes from an older app no longer work properly",
+        "A node pretending to be one of your contacts with a different key is refused"
+      ]
+    },
     {
       "version": "41ed5cf3",
       "date": "2026-12-23",
@@ -147,5 +159,5 @@
     }
   ],
   "min_app": "0.1",
-  "signature": "8cd057ed39c281f64303957e707254464abf33c4d7dae0b6ed9118f359b6bf6294b871dea573a9e7dcb08b580a12900b3533e8e8f409e058193b3b1e8df97109"
+  "signature": "1da558fefedcc21d95faf5c5a124b4bc0d4d7c1d8b4ced278011da923bd3d04c27039f02ec7d5afac49ef7944a9cab5bdc9eec98429af622feaaa1318fd8fe0e"
 }
