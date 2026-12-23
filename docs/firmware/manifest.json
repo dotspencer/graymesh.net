@@ -1,13 +1,20 @@
 {
-  "version": "2b6a1186",
-  "size": 323364,
-  "crc32": "feae9bf3",
-  "sha256": "8d70c25403b7888b51db3ee6755d576b09498c1891fa6212964d376282a50464",
-  "url": "https://graymesh.net/firmware/graymesh-2b6a1186.bin",
+  "version": "c8e45dbc",
+  "size": 323652,
+  "crc32": "80776641",
+  "sha256": "3f94c56e6064d60447bb95758e75d6ac5a1b7b770b424a360c399a7bbd08573d",
+  "url": "https://graymesh.net/firmware/graymesh-c8e45dbc.bin",
   "notes": [
-    "Fixed: with several portable nodes close together, a rooftop node could stay quiet because it heard them repeat a message first, and the message went no further. Rooftop nodes now pass it on anyway"
+    "More direct messages get through on weak links: when the channel is quiet, a message gets a fourth try. It takes no longer to tell you if a message couldn't be confirmed"
   ],
   "releases": [
+    {
+      "version": "c8e45dbc",
+      "date": "2026-12-23",
+      "notes": [
+        "More direct messages get through on weak links: when the channel is quiet, a message gets a fourth try. It takes no longer to tell you if a message couldn't be confirmed"
+      ]
+    },
     {
       "version": "2b6a1186",
       "date": "2026-12-23",
@@ -163,5 +170,5 @@
     }
   ],
   "min_app": "0.1",
-  "signature": "df76be2124e97ff29a417d6a5e577fb360cca9731c8bbc1bfcce88396c553e81a890c833f2b9863c9d3056f0dec2c0e8fbdd14b8d2f58641f57a21afb03eb905"
+  "signature": "a654ce7a28ed7db4e90c9d30c3d190bda63e7db62ca4ddea97a88d556cb2897766e23e443b30404a6c994c88c67ca3fc5e26167d0629d89a7802ed3441edd006"
 }
