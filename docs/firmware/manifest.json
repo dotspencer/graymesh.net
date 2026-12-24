@@ -1,13 +1,26 @@
 {
-  "version": "c8e45dbc",
-  "size": 323652,
-  "crc32": "80776641",
-  "sha256": "3f94c56e6064d60447bb95758e75d6ac5a1b7b770b424a360c399a7bbd08573d",
-  "url": "https://graymesh.net/firmware/graymesh-c8e45dbc.bin",
+  "version": "b86284c6",
+  "size": 323812,
+  "crc32": "b953760e",
+  "sha256": "b6bfda3f38fbe8f670398a2dc05ae050db84d046ae2939d753ce17978c09f7ce",
+  "url": "https://graymesh.net/firmware/graymesh-b86284c6.bin",
   "notes": [
-    "More direct messages get through on weak links: when the channel is quiet, a message gets a fourth try. It takes no longer to tell you if a message couldn't be confirmed"
+    "Needs the matching app (build 14 or later) for message requests",
+    "If the reply to your message request gets lost, the other person's first message now fixes it, instead of showing \"Not accepted yet\"",
+    "Someone you removed can no longer come back through a late accept",
+    "A failed background save of contacts no longer makes a message you're sending show \"Not sent\""
   ],
   "releases": [
+    {
+      "version": "b86284c6",
+      "date": "2026-12-23",
+      "notes": [
+        "Needs the matching app (build 14 or later) for message requests",
+        "If the reply to your message request gets lost, the other person's first message now fixes it, instead of showing \"Not accepted yet\"",
+        "Someone you removed can no longer come back through a late accept",
+        "A failed background save of contacts no longer makes a message you're sending show \"Not sent\""
+      ]
+    },
     {
       "version": "c8e45dbc",
       "date": "2026-12-23",
@@ -170,5 +183,5 @@
     }
   ],
   "min_app": "0.1",
-  "signature": "a654ce7a28ed7db4e90c9d30c3d190bda63e7db62ca4ddea97a88d556cb2897766e23e443b30404a6c994c88c67ca3fc5e26167d0629d89a7802ed3441edd006"
+  "signature": "6b7829656ca4e8c5e76fcf6966c1ee5d2ac2072061ff8a893bafef771b312c967c029fa83e24bdc32ee0fabc37a9a92710497f04549c7b1594e97df01bcca704"
 }
