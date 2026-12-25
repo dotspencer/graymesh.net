@@ -1,13 +1,24 @@
 {
-  "version": "e0edbe16",
-  "size": 323972,
-  "crc32": "c08caa0a",
-  "sha256": "33b193984fbeb2dcf099fd181219472dec50dac31819d270ef20d86957527beb",
-  "url": "https://graymesh.net/firmware/graymesh-e0edbe16.bin",
+  "version": "613d7727",
+  "size": 328484,
+  "crc32": "34efa915",
+  "sha256": "cb512fc75c3a605aff9e5b857b46c83496e3a5e5af8fbe0657fb45f7fe76c44e",
+  "url": "https://graymesh.net/firmware/graymesh-613d7727.bin",
   "notes": [
-    "Messages take a better path: a node that faintly hears a distant node now sends through a closer one with a strong signal, if that adds only one hop. Before, it could keep choosing the faint one, which often didn't hear it"
+    "Messages spread more efficiently: rooftop nodes now usually repeat a message first, and a portable node that helps out waits to see if it's still needed. In simulation, messages over weak links are confirmed sooner and portable nodes send less",
+    "WisMesh Tag: hold the front button for 3 seconds to turn it off, and press it to turn it on",
+    "WisMesh Tag: it can play a short tune for a new direct message or private channel message. It's off at first; the switch comes with the next app update"
   ],
   "releases": [
+    {
+      "version": "613d7727",
+      "date": "2026-12-24",
+      "notes": [
+        "Messages spread more efficiently: rooftop nodes now usually repeat a message first, and a portable node that helps out waits to see if it's still needed. In simulation, messages over weak links are confirmed sooner and portable nodes send less",
+        "WisMesh Tag: hold the front button for 3 seconds to turn it off, and press it to turn it on",
+        "WisMesh Tag: it can play a short tune for a new direct message or private channel message. It's off at first; the switch comes with the next app update"
+      ]
+    },
     {
       "version": "e0edbe16",
       "date": "2026-12-24",
@@ -187,5 +198,5 @@
     }
   ],
   "min_app": "0.1",
-  "signature": "c70c219c94bd5cb30e839b3f334c0b6a6dc5878ef376006cc83bca34051dca70804aa5c7c9c13728748198e97e3539fe0ffc76da262cf061079ab4b8f56e4206"
+  "signature": "98662d4c139a96162371f742bcd7607c13306325dfdcb5532fe863a194fd68f673c54b5013d51adf38499cd343454716fab3e5642f09dfa3d547ce281b19330c"
 }
