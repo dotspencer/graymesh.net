@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Install GrayMesh</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<main>
+<a class="brand brand-sm" href="/">
+<img class="logo" src="/mark.svg" width="28" height="28" alt="">
+<span class="wordmark">GrayMesh</span>
+</a>
+<h1>Install</h1>
+<p>Put GrayMesh on a <b>RAK4631</b> or <b>WisMesh Tag</b> (US, 915 MHz version). You need a computer and a USB cable that carries data, not just power.</p>
+<!-- Once graymesh.uf2 is published: <a class="button" href="/firmware/graymesh.uf2" download>Download firmware</a> -->
+<span class="button off">Firmware coming soon</span>
+<p class="small">This replaces Meshtastic or MeshCore and erases its settings.</p>
+
+<ol class="steps">
+<li><b>Plug it in.</b> Attach the antenna first, then connect the board to your computer.</li>
+<li><b>Double-press reset.</b> A drive named <code>RAK4631</code> appears. On a WisMesh Tag, reset is the back button.</li>
+<li><b>Drag <code>graymesh.uf2</code> onto the drive.</b> The board restarts by itself and the drive disappears. Your computer may warn that it wasn't ejected; that's normal.</li>
+</ol>
+
+<p>That's it. <a href="/start/">Set it up in the app</a>. Later updates go over Bluetooth, no cable.</p>
+
+<h2>If something's off</h2>
+<ul>
+<li><b>No drive?</b> Press reset twice, quickly. If that doesn't work, try another cable.</li>
+<li><b>Not in the app after a minute?</b> Double-press reset again and open <code>INFO_UF2.TXT</code> on the drive. It should say <code>S140 6.1.1</code>; GrayMesh won't start on a board with another version.</li>
+</ul>
+</main>
+</body>
+</html>
