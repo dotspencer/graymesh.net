@@ -1,15 +1,20 @@
 {
-  "version": "613d7727",
-  "size": 328484,
-  "crc32": "34efa915",
-  "sha256": "cb512fc75c3a605aff9e5b857b46c83496e3a5e5af8fbe0657fb45f7fe76c44e",
-  "url": "https://graymesh.net/firmware/graymesh-613d7727.bin",
+  "version": "dbcb90cb",
+  "size": 328004,
+  "crc32": "e1ee334c",
+  "sha256": "df51c1a2de4b3d7231415bb2317f12a624a2aa4690425b6b53caba391ae28cf0",
+  "url": "https://graymesh.net/firmware/graymesh-dbcb90cb.bin",
   "notes": [
-    "Messages spread more efficiently: rooftop nodes now usually repeat a message first, and a portable node that helps out waits to see if it's still needed. In simulation, messages over weak links are confirmed sooner and portable nodes send less",
-    "WisMesh Tag: hold the front button for 3 seconds to turn it off, and press it to turn it on",
-    "WisMesh Tag: it can play a short tune for a new direct message or private channel message. It's off at first; the switch comes with the next app update"
+    "The node now answers a command it doesn't know with an error instead of a blank line, so a newer app won't get stuck connecting to it"
   ],
   "releases": [
+    {
+      "version": "dbcb90cb",
+      "date": "2026-12-25",
+      "notes": [
+        "The node now answers a command it doesn't know with an error instead of a blank line, so a newer app won't get stuck connecting to it"
+      ]
+    },
     {
       "version": "613d7727",
       "date": "2026-12-24",
@@ -198,5 +203,5 @@
     }
   ],
   "min_app": "0.1",
-  "signature": "98662d4c139a96162371f742bcd7607c13306325dfdcb5532fe863a194fd68f673c54b5013d51adf38499cd343454716fab3e5642f09dfa3d547ce281b19330c"
+  "signature": "a52bc91b32ca551748c5259b09074b9a7ef92f44ac8777fe77e58de49e8b1c66aa23b84a6232efb4761eff7bc3e745d95fb6e30924dc00ad12d989a6b88a490d"
 }
