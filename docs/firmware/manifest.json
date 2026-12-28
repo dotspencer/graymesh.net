@@ -1,13 +1,22 @@
 {
-  "version": "dbcb90cb",
-  "size": 328004,
-  "crc32": "e1ee334c",
-  "sha256": "df51c1a2de4b3d7231415bb2317f12a624a2aa4690425b6b53caba391ae28cf0",
-  "url": "https://graymesh.net/firmware/graymesh-dbcb90cb.bin",
+  "version": "50083064",
+  "size": 328228,
+  "crc32": "de79aa14",
+  "sha256": "c0ca27c99d86fa33978701da4e336a3d0c4bfe7c80e832d344b69d9d6e0b31c8",
+  "url": "https://graymesh.net/firmware/graymesh-50083064.bin",
   "notes": [
-    "The node now answers a command it doesn't know with an error instead of a blank line, so a newer app won't get stuck connecting to it"
+    "Better in crowds: when a portable node hears 15 or more others nearby, such as at an event, nodes take turns repeating messages instead of all sending at once. In simulation, far more messages get through when the channel is busy",
+    "The \"channel load\" reading now drops when the channel goes quiet, instead of staying at its last busy value"
   ],
   "releases": [
+    {
+      "version": "50083064",
+      "date": "2026-12-27",
+      "notes": [
+        "Better in crowds: when a portable node hears 15 or more others nearby, such as at an event, nodes take turns repeating messages instead of all sending at once. In simulation, far more messages get through when the channel is busy",
+        "The \"channel load\" reading now drops when the channel goes quiet, instead of staying at its last busy value"
+      ]
+    },
     {
       "version": "dbcb90cb",
       "date": "2026-12-25",
@@ -203,5 +212,5 @@
     }
   ],
   "min_app": "0.1",
-  "signature": "a52bc91b32ca551748c5259b09074b9a7ef92f44ac8777fe77e58de49e8b1c66aa23b84a6232efb4761eff7bc3e745d95fb6e30924dc00ad12d989a6b88a490d"
+  "signature": "6fed44fc7f4b8997d5fe6a04fdfa9f7fa5b532c8a968e40df5050a0fd85c44da309338f91d2348c7380142522403367ef98bf163320067c670e8a53330cd860c"
 }
