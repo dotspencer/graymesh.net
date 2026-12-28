@@ -1,14 +1,20 @@
 {
-  "version": "50083064",
-  "size": 328228,
-  "crc32": "de79aa14",
-  "sha256": "c0ca27c99d86fa33978701da4e336a3d0c4bfe7c80e832d344b69d9d6e0b31c8",
-  "url": "https://graymesh.net/firmware/graymesh-50083064.bin",
+  "version": "bf0fd838",
+  "size": 328804,
+  "crc32": "79b0408a",
+  "sha256": "fa88b71eb898ac8f1fad4f84393beae781e56065574af0d812703bba091696d0",
+  "url": "https://graymesh.net/firmware/graymesh-bf0fd838.bin",
   "notes": [
-    "Better in crowds: when a portable node hears 15 or more others nearby, such as at an event, nodes take turns repeating messages instead of all sending at once. In simulation, far more messages get through when the channel is busy",
-    "The \"channel load\" reading now drops when the channel goes quiet, instead of staying at its last busy value"
+    "A node now remembers what its last warning said until it restarts, not only how many there were. For now it takes a computer to read it"
   ],
   "releases": [
+    {
+      "version": "bf0fd838",
+      "date": "2026-12-27",
+      "notes": [
+        "A node now remembers what its last warning said until it restarts, not only how many there were. For now it takes a computer to read it"
+      ]
+    },
     {
       "version": "50083064",
       "date": "2026-12-27",
@@ -212,5 +218,5 @@
     }
   ],
   "min_app": "0.1",
-  "signature": "6fed44fc7f4b8997d5fe6a04fdfa9f7fa5b532c8a968e40df5050a0fd85c44da309338f91d2348c7380142522403367ef98bf163320067c670e8a53330cd860c"
+  "signature": "25ad35915257414fa91b85084133d1813d8f378c9bee94a930708542031d224fdd383cb08d79b3728fb376e95a03c98fd5f962ce001652ffcc571a57ee60390a"
 }
