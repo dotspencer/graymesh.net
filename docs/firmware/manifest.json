@@ -5,215 +5,215 @@
   "sha256": "fa88b71eb898ac8f1fad4f84393beae781e56065574af0d812703bba091696d0",
   "url": "https://graymesh.net/firmware/graymesh-bf0fd838.bin",
   "notes": [
-    "A node now remembers what its last warning said until it restarts, not only how many there were. For now it takes a computer to read it"
+    "New `warning` command shows a node's last warning (over USB or Bluetooth)"
   ],
   "releases": [
     {
       "version": "bf0fd838",
       "date": "2026-12-27",
       "notes": [
-        "A node now remembers what its last warning said until it restarts, not only how many there were. For now it takes a computer to read it"
+        "New `warning` command shows a node's last warning (over USB or Bluetooth)"
       ]
     },
     {
       "version": "50083064",
       "date": "2026-12-27",
       "notes": [
-        "Better in crowds: when a portable node hears 15 or more others nearby, such as at an event, nodes take turns repeating messages instead of all sending at once. In simulation, far more messages get through when the channel is busy",
-        "The \"channel load\" reading now drops when the channel goes quiet, instead of staying at its last busy value"
+        "In a crowd (15+ nodes nearby), portable nodes take turns repeating messages",
+        "Fixed: channel load stayed high after the channel went quiet"
       ]
     },
     {
       "version": "dbcb90cb",
       "date": "2026-12-25",
       "notes": [
-        "The node now answers a command it doesn't know with an error instead of a blank line, so a newer app won't get stuck connecting to it"
+        "Unknown commands get an error reply, so a newer app can't get stuck connecting"
       ]
     },
     {
       "version": "613d7727",
       "date": "2026-12-24",
       "notes": [
-        "Messages spread more efficiently: rooftop nodes now usually repeat a message first, and a portable node that helps out waits to see if it's still needed. In simulation, messages over weak links are confirmed sooner and portable nodes send less",
-        "WisMesh Tag: hold the front button for 3 seconds to turn it off, and press it to turn it on",
-        "WisMesh Tag: it can play a short tune for a new direct message or private channel message. It's off at first; the switch comes with the next app update"
+        "Rooftop nodes usually repeat messages first; portable nodes repeat only if still needed",
+        "WisMesh Tag: hold the button 3 seconds to turn off, press to turn on",
+        "WisMesh Tag: optional tune for new direct and private channel messages (off by default)"
       ]
     },
     {
       "version": "e0edbe16",
       "date": "2026-12-24",
       "notes": [
-        "Messages take a better path: a node that faintly hears a distant node now sends through a closer one with a strong signal, if that adds only one hop. Before, it could keep choosing the faint one, which often didn't hear it"
+        "Messages prefer a strong nearby node over a faint distant one when it adds only one hop"
       ]
     },
     {
       "version": "b86284c6",
       "date": "2026-12-23",
       "notes": [
-        "Needs the matching app (build 14 or later) for message requests",
-        "If the reply to your message request gets lost, the other person's first message now fixes it, instead of showing \"Not accepted yet\"",
-        "Someone you removed can no longer come back through a late accept",
-        "A failed background save of contacts no longer makes a message you're sending show \"Not sent\""
+        "Message requests need app build 14 or later",
+        "Fixed: a lost reply to a message request left it at \"Not accepted yet\"",
+        "Fixed: someone you removed could come back through a late accept",
+        "Fixed: a message could show \"Not sent\" when saving contacts failed"
       ]
     },
     {
       "version": "c8e45dbc",
       "date": "2026-12-23",
       "notes": [
-        "More direct messages get through on weak links: when the channel is quiet, a message gets a fourth try. It takes no longer to tell you if a message couldn't be confirmed"
+        "Direct messages get a fourth try when the channel is quiet"
       ]
     },
     {
       "version": "2b6a1186",
       "date": "2026-12-23",
       "notes": [
-        "Fixed: with several portable nodes close together, a rooftop node could stay quiet because it heard them repeat a message first, and the message went no further. Rooftop nodes now pass it on anyway"
+        "Fixed: rooftop nodes could stay quiet when portable nodes nearby repeated a message first"
       ]
     },
     {
       "version": "87022d9f",
       "date": "2026-12-23",
       "notes": [
-        "Contacts are simpler: there's one kind of contact and one kind of request. Someone asks to connect, and you accept or ignore",
-        "Update the GrayMesh app first: an older app shows no contacts once your node has this version. Your contacts and messages are kept",
-        "QR codes and links are shorter. Make a new one to share: codes from an older app no longer work properly",
-        "A node pretending to be one of your contacts with a different key is refused"
+        "Update the app first: older versions show no contacts with this firmware",
+        "One kind of contact and one kind of request",
+        "Shorter QR codes and links; old ones no longer work, so share a new one",
+        "Refuses a node posing as a contact with a different key"
       ]
     },
     {
       "version": "41ed5cf3",
       "date": "2026-12-23",
       "notes": [
-        "More direct messages show as delivered: when a node confirms a message and hears no other node pass the confirmation on, it sends it once more",
-        "A node's health shows its busiest channel load since it started, and how often it repeated a confirmation"
+        "Delivery confirmations are sent again if no other node passes them on",
+        "Health shows the busiest channel load and repeated confirmations"
       ]
     },
     {
       "version": "ea08fb55",
       "date": "2026-12-22",
       "notes": [
-        "Fixed: if a node's radio reset itself, say in a brief power dip, the node could stop hearing anything until it was restarted. It now notices within seconds and sets the radio up again",
-        "Fixed: a very strong signal nearby could leave the radio hard of hearing",
-        "Fixed: a channel message that first arrived damaged could be lost, even when a good copy followed",
-        "Fixed: losing power at just the wrong moment could make a node reuse old message numbers"
+        "Fixed: a node could stop hearing after its radio reset itself",
+        "Fixed: a very strong signal could leave the radio hard of hearing",
+        "Fixed: a channel message could be lost if its first copy arrived damaged",
+        "Fixed: losing power could make a node reuse message numbers"
       ]
     },
     {
       "version": "e59527ec",
       "date": "2026-12-22",
       "notes": [
-        "Your node hears weak signals slightly better, using a little more power while listening",
-        "Fixed: a node whose radio kept failing to check for a clear channel could stop sending. It now resets the radio, and warns when the channel has been busy for a minute",
-        "Fixed: losing power while old messages were being cleared could leave damaged space that confused message saving. Your node now spots it and cleans it up",
-        "Loading long lists over a slow Bluetooth connection can no longer hold a node up long enough to restart it",
-        "After a crash, a node's health shows where it happened over the mesh too, not only when connected"
+        "Hears weak signals slightly better, using a little more power",
+        "Fixed: a node could stop sending when its radio couldn't check for a clear channel",
+        "Fixed: losing power while clearing old messages could disrupt saving",
+        "Fixed: loading long lists over slow Bluetooth could restart a node",
+        "Health shows where a crash happened over the mesh too"
       ]
     },
     {
       "version": "5fe2ee6a",
       "date": "2026-12-21",
       "notes": [
-        "Removed a redundant Bluetooth name update that ran while your phone was connected. Renaming works as before, with no visible change expected on iPhone."
+        "Removed a redundant Bluetooth name update"
       ]
     },
     {
       "version": "f229e5e8",
       "date": "2026-12-21",
       "notes": [
-        "Fixed: a rare crash while saving to flash, most likely during a firmware update, which stopped the update partway. The node kept its old firmware and kept running"
+        "Fixed: a rare crash while saving, which could stop a firmware update partway"
       ]
     },
     {
       "version": "27f8986f",
       "date": "2026-12-21",
       "notes": [
-        "Node names now use letters, numbers, spaces and - _ . ' ( ) [ ] & ! ? +, up to 16 characters. Names other nodes already use still show as they are",
-        "After a rename, your iPhone's Bluetooth settings show the new name on its own, without restarting the node",
-        "Fixed: a node named 14 characters or longer lost Bluetooth after restarting, so the app couldn't connect and updates couldn't install"
+        "Node names: up to 16 letters, numbers, spaces and - _ . ' ( ) [ ] & ! ? +",
+        "iPhone Bluetooth settings show a new name without a restart",
+        "Fixed: names of 14 or more characters broke Bluetooth after a restart"
       ]
     },
     {
       "version": "afcb108b",
       "date": "2026-12-20",
       "notes": [
-        "If a name, type or channel change can't be saved, your node now says so and keeps everything as it was, messages included",
-        "After an unexpected restart, the node's health shows where it happened, to help find and fix the cause"
+        "If a name, type or channel change can't be saved, the node says so and changes nothing",
+        "Health shows where an unexpected restart happened"
       ]
     },
     {
       "version": "cd0bed4c",
       "date": "2026-12-20",
       "notes": [
-        "Refresh a saved contact\u2019s name from node details without sending a DM. Your node checks the signed reply against the full saved key and leaves verification and pending requests unchanged."
+        "Refresh a contact's name without sending a message"
       ]
     },
     {
       "version": "9541b5c5",
       "date": "2026-12-18",
       "notes": [
-        "Update heard reach when a newer packet arrives only through a relay instead of sticking on stale direct signal"
+        "Fixed: a node kept showing as direct after it was only heard through a relay"
       ]
     },
     {
       "version": "16846af7",
       "date": "2026-12-18",
       "notes": [
-        "Switch straight to flooding on the second DM try after a missed 4 s neighbor attempt so portable nodes recover faster after moving away"
+        "Direct messages recover faster after you move: the second try goes through any node"
       ]
     },
     {
       "version": "5d630dee",
       "date": "2026-12-18",
       "notes": [
-        "Track 24 hours of hourly battery voltage readings (`bat24`) in health replies for local and remote solar monitoring"
+        "Health includes 24 hours of battery readings"
       ]
     },
     {
       "version": "0d603b59",
       "date": "2026-12-18",
       "notes": [
-        "Freshly flashed or wiped nodes now default to Portable until configured as Fixed"
+        "New and wiped nodes start as Portable"
       ]
     },
     {
       "version": "c715f801",
       "date": "2026-12-17",
       "notes": [
-        "Public `#` channel names are now normalized to lowercase (`a-z`, `0-9`, `-`, `_`) so mixed casing always joins the same channel"
+        "Public channel names are always lowercase, so everyone joins the same one"
       ]
     },
     {
       "version": "6b746bff",
       "date": "2026-12-17",
       "notes": [
-        "Clear saved messages for any channel (or DM) without leaving it (`clear` command + Channel Info)"
+        "Clear a chat's saved messages without leaving it"
       ]
     },
     {
       "version": "fafc70f1",
       "date": "2026-12-17",
       "notes": [
-        "Dedicated GrayMesh LoRa sync word (0x47) to ignore default 0x12 traffic (requires updating all nodes in your mesh)",
-        "Reject \"-\" and blank node names"
+        "Ignores other LoRa networks' traffic; update every node in your mesh",
+        "Node names can't be blank or \"-\""
       ]
     },
     {
       "version": "2f446272",
       "date": "2026-12-17",
       "notes": [
-        "Unified power-cut-safe flash writes with test commands in every build",
-        "Battery-safe BLE firmware updates (HFXO guard during MPSL flash erases)",
-        "Symmetric contact verification tokens and cleaner routing (removed dead-weight routing rules)",
-        "Conversation tombstones on contact removal and channel leave"
+        "Saved data survives losing power",
+        "Firmware updates over Bluetooth are safe on battery",
+        "Both contacts see the same verification code",
+        "Removing a contact or leaving a channel clears its messages"
       ]
     },
     {
       "version": "51228564",
       "date": "2026-12-17",
       "notes": [
-        "Messages (received and sent) stored on the node with timestamps and per-chat read state",
-        "Contact `waiting` gate on DMs and automatic `notcontact` recovery",
-        "Saved 128-entry heard list with signed `whois` / `I-am` names and node types"
+        "Messages are saved on the node, with times and read state",
+        "Direct messages wait until a contact accepts",
+        "Remembers 128 heard nodes, with signed names and types"
       ]
     }
   ],
