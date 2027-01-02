@@ -1,13 +1,24 @@
 {
-  "version": "bf0fd838",
-  "size": 328804,
-  "crc32": "79b0408a",
-  "sha256": "fa88b71eb898ac8f1fad4f84393beae781e56065574af0d812703bba091696d0",
-  "url": "https://graymesh.net/firmware/graymesh-bf0fd838.bin",
+  "version": "ca9fc396",
+  "size": 332612,
+  "crc32": "126bb7e7",
+  "sha256": "50842dd04de24d5835e7b8f63e464ed3dd7d3665e44c9a6d2404279461c1396d",
+  "url": "https://graymesh.net/firmware/graymesh-ca9fc396.bin",
   "notes": [
-    "New `warning` command shows a node's last warning (over USB or Bluetooth)"
+    "Update all your nodes: direct messages don't work reliably between this and older versions",
+    "Direct messages carry their route, and go around a node that stops answering",
+    "Looking up a node (`whois`) updates its saved name; direct messages no longer do"
   ],
   "releases": [
+    {
+      "version": "ca9fc396",
+      "date": "2027-01-02",
+      "notes": [
+        "Update all your nodes: direct messages don't work reliably between this and older versions",
+        "Direct messages carry their route, and go around a node that stops answering",
+        "Looking up a node (`whois`) updates its saved name; direct messages no longer do"
+      ]
+    },
     {
       "version": "bf0fd838",
       "date": "2026-12-27",
@@ -218,5 +229,5 @@
     }
   ],
   "min_app": "0.1",
-  "signature": "25ad35915257414fa91b85084133d1813d8f378c9bee94a930708542031d224fdd383cb08d79b3728fb376e95a03c98fd5f962ce001652ffcc571a57ee60390a"
+  "signature": "af7eccade24a2b30db63b528cd53f9a086321a9704da7081d57f224a91de5a599c38afda5a3e2ea8977a50c7f9bd09c79739775dcf49cbe55a4c08f6a44c050c"
 }
